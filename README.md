@@ -1,22 +1,59 @@
-## Junyi Li
+<h1 align="center">Hi 👋, I'm Junyi Li</h1>
 
-Scientific machine learning and CFD for thermal-fluid problems. I reconstruct full turbulent flow fields from sparse sensor measurements, build GPU numerical solvers, and run the Slurm cluster my lab trains on.
+<p align="center">
+  Research Software · Scientific ML · CFD · GPU / HPC
+</p>
 
-M.S., Engineering and System Science, National Tsing Hua University (Applied CFD & Heat Transfer Lab). Graduating January 2027; seeking an R&D Substitute Service (研發替代役) role, available from 15 February 2027.
+<p align="center">
+  <a href="https://www.nthu.edu.tw/" target="_blank">
+    <img src="https://img.shields.io/badge/NTHU-M.S.%20Student-0b7285?style=for-the-badge" />
+  </a>
+  <img src="https://img.shields.io/badge/Taiwan-%F0%9F%87%B9%F0%9F%87%BC-2f9e44?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/R%26D%20Substitute%20Service-from%20Feb%202027-7C3AED?style=for-the-badge" />
+</p>
 
-### Selected projects
+<p align="center">
+  <a href="https://drive.google.com/file/d/1slrH9_b-E1ZHO-rpmQvn6wm2vyau8aDG/view"><img src="https://img.shields.io/badge/Resume-PDF-0b7285?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/junyi-li-a76068340"><img src="https://img.shields.io/badge/LinkedIn-Junyi%20Li-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:junyili.contact@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-| Project | What it is |
-|---|---|
-| [pi-lnn-jax](https://github.com/latteine1217/pi-lnn-jax) | **PI-CON** (M.S. thesis): a physics-informed neural operator in JAX/Flax that reconstructs velocity and pressure from sparse sensors. 8.8% velocity relative L2 error with 200 sensors on 2D Kolmogorov flow at Re=10,000 across five seeds. Manuscript in preparation for submission to *Physics of Fluids*. |
-| [quabla](https://github.com/latteine1217/quabla) | Differentiable scientific computing in Python, powered by Rust: higher-order autodiff for PINNs on CPU, CUDA, and Apple silicon. |
-| [cfd_taichi](https://github.com/latteine1217/cfd_taichi) | GPU finite-volume and lattice-Boltzmann CFD toolkit in Taichi, with a benchmark registry and regression tests. |
-| [pourover-physics](https://github.com/latteine1217/pourover-physics) | Physics model of V60 pour-over coffee: Darcy flow through a swelling bed, size-resolved extraction, and heat loss, calibrated on brew-video measurements. |
+---
 
-### Tools
 
-Python · JAX/Flax · PyTorch · Taichi · Rust · ANSYS Fluent · OpenFOAM · Linux · Slurm · Ansible · CUDA
+## 🧑‍💻 About Me
 
-### Contact
+- 🛠️ I build **research software for physics simulation**: GPU solvers, a differentiable-programming library, and ML training pipelines. Mostly Python (JAX, PyTorch, Taichi), with Rust and CUDA where performance matters.
+- ⚡ I enjoy **performance work**: profiling memory and runtime, choosing the right automatic-differentiation strategy, and fitting full-scale models on a single GPU.
+- 🖥️ I **administer a Slurm GPU cluster** and manage it as code with Ansible: provisioning, scheduling, CUDA drivers and toolkits.
+- 🌊 Domain background in **CFD and heat transfer**, so I can work between simulation engineers and ML engineers.
+- 🎓 M.S. in Engineering and System Science at **National Tsing Hua University (NTHU)**, graduating January 2027.
+- 🔍 Looking for an **R&D Substitute Service (研發替代役)** role in scientific software, simulation, or scientific ML, available from February 2027.
 
-[junyili.contact@gmail.com](mailto:junyili.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/junyi-li-a76068340)
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=latteine1217&show_icons=true&hide_border=true&theme=transparent&title_color=0b7285&icon_color=0b7285&text_color=8b949e" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=latteine1217&layout=compact&hide_border=true&theme=transparent&title_color=0b7285&text_color=8b949e" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=latteine1217&hide_border=true&theme=transparent&ring=0b7285&fire=0b7285&currStreakLabel=0b7285" />
+</p>
+
+---
+
+## 🤝 Connect
+
+<p>
+  <a href="https://drive.google.com/file/d/1slrH9_b-E1ZHO-rpmQvn6wm2vyau8aDG/view">
+    <img src="https://img.shields.io/badge/Resume-PDF-0b7285?style=flat-square&logo=googledrive&logoColor=white" />
+  </a>
+  <a href="mailto:junyili.contact@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/junyi-li-a76068340">
+    <img src="https://img.shields.io/badge/LinkedIn-Junyi%20Li-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
