@@ -1,44 +1,22 @@
-<h1 align="center">Hi 👋, I'm Junyi Li</h1>
+## Junyi Li
 
-<p align="center">
-  Scientific Machine Learning · CFD · Scientific Computing
-</p>
+Scientific machine learning and CFD for thermal-fluid problems. I reconstruct full turbulent flow fields from sparse sensor measurements, build GPU numerical solvers, and run the Slurm cluster my lab trains on.
 
-<p align="center">
-  <a href="https://www.nthu.edu.tw/" target="_blank">
-    <img src="https://img.shields.io/badge/NTHU-M.S.%20Student-0b7285?style=for-the-badge" />
-  </a>
-  <img src="https://img.shields.io/badge/Taiwan-%F0%9F%87%B9%F0%9F%87%BC-2f9e44?style=for-the-badge" />
-</p>
+M.S., Engineering and System Science, National Tsing Hua University (Applied CFD & Heat Transfer Lab). Graduating January 2027; seeking an R&D Substitute Service (研發替代役) role, available from 15 February 2027.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JAX-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/CFD-0F172A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SciML-7C3AED?style=for-the-badge" />
-</p>
+### Selected projects
 
----
+| Project | What it is |
+|---|---|
+| [pi-lnn-jax](https://github.com/latteine1217/pi-lnn-jax) | **PI-CON** (M.S. thesis): a physics-informed neural operator in JAX/Flax that reconstructs velocity and pressure from sparse sensors. 8.8% velocity relative L2 error with 200 sensors on 2D Kolmogorov flow at Re=10,000 across five seeds. Manuscript in preparation for submission to *Physics of Fluids*. |
+| [quabla](https://github.com/latteine1217/quabla) | Differentiable scientific computing in Python, powered by Rust: higher-order autodiff for PINNs on CPU, CUDA, and Apple silicon. |
+| [cfd_taichi](https://github.com/latteine1217/cfd_taichi) | GPU finite-volume and lattice-Boltzmann CFD toolkit in Taichi, with a benchmark registry and regression tests. |
+| [pourover-physics](https://github.com/latteine1217/pourover-physics) | Physics model of V60 pour-over coffee: Darcy flow through a swelling bed, size-resolved extraction, and heat loss, calibrated on brew-video measurements. |
 
-## 🧑‍💻 About Me
+### Tools
 
-- 🎓 M.S. student at **National Tsing Hua University (NTHU)**, Applied CFD & Heat Transfer Lab.
-- 🔬 Working on **physics-informed machine learning for turbulent-flow reconstruction**.
-- 🧠 Interested in **Scientific Machine Learning, Neural Operators, PINNs, CFD, and numerical PDEs**.
-- ⚡ Mainly working with **JAX / Flax, PyTorch, and GPU computing**.
-- 🖥️ Also interested in **HPC and scalable scientific computing**.
-- 🔧 Most of my repositories are research implementations, numerical experiments, and reproducible benchmarks.
+Python · JAX/Flax · PyTorch · Taichi · Rust · ANSYS Fluent · OpenFOAM · Linux · Slurm · Ansible · CUDA
 
----
+### Contact
 
-## 🤝 Connect
-
-<p>
-  <a href="mailto:felix.tc.tw@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/junyi-li-a76068340">
-    <img src="https://img.shields.io/badge/LinkedIn-Junyi%20Li-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+[junyili.contact@gmail.com](mailto:junyili.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/junyi-li-a76068340)
